@@ -224,7 +224,7 @@ a {
   text-transform: uppercase;
 }
 
-.premiumHero h1 {
+.premiumHero .heroBrand {
   max-width: 980px;
   margin: 0 auto;
   font-size: clamp(54px, 8vw, 118px);
@@ -233,7 +233,7 @@ a {
   font-weight: 700;
 }
 
-.premiumHero h1 span {
+.premiumHero .heroBrand span {
   display: block;
   background: linear-gradient(90deg, #ffffff, var(--gold-2), #ffffff);
   -webkit-background-clip: text;
@@ -751,7 +751,7 @@ a {
     padding: 76px 0 76px;
   }
 
-  .premiumHero h1 {
+  .premiumHero .heroBrand {
     font-size: clamp(48px, 15vw, 72px);
   }
 
@@ -824,7 +824,7 @@ body {
   letter-spacing: 0.14em;
 }
 
-.premiumHero h1 {
+.premiumHero .heroBrand {
   max-width: var(--container);
   font-family: var(--font-display), Georgia, serif;
   font-weight: 700;
@@ -833,7 +833,7 @@ body {
   letter-spacing: -0.02em;
 }
 
-.premiumHero h1 span {
+.premiumHero .heroBrand span {
   margin-top: 4px;
 }
 
@@ -1051,7 +1051,7 @@ body {
     width: min(var(--container), calc(100% - 72px));
   }
 
-  .premiumHero h1 {
+  .premiumHero .heroBrand {
     max-width: var(--container);
   }
 }
@@ -1064,7 +1064,7 @@ body {
     min-height: auto;
   }
 
-  .premiumHero h1 {
+  .premiumHero .heroBrand {
     font-size: clamp(64px, 12vw, 98px);
   }
 
@@ -1088,7 +1088,7 @@ body {
     padding-bottom: 90px;
   }
 
-  .premiumHero h1 {
+  .premiumHero .heroBrand {
     font-size: clamp(54px, 16vw, 78px);
     line-height: 0.96;
     letter-spacing: -0.02em;
@@ -1197,7 +1197,7 @@ body {
   font-weight: 700;
 }
 
-.premiumHero h1 {
+.premiumHero .heroBrand {
   max-width: 930px;
   font-family: var(--font-plex), system-ui, sans-serif;
   font-weight: 700;
@@ -1206,7 +1206,7 @@ body {
   letter-spacing: -0.02em;
 }
 
-.premiumHero h1 span {
+.premiumHero .heroBrand span {
   margin-top: 0;
   color: #ffffff;
   background: none;
@@ -1404,7 +1404,7 @@ body {
 /* Mobile typography */
 
 @media (max-width: 760px) {
-  .premiumHero h1 {
+  .premiumHero .heroBrand {
     font-size: clamp(34px, 9vw, 42px);
     line-height: 1.04;
   }
@@ -1472,7 +1472,7 @@ body {
   font-weight: 700;
 }
 
-.premiumHero h1 {
+.premiumHero .heroBrand {
   max-width: 930px;
   font-family: var(--font-plex), system-ui, sans-serif;
   font-weight: 700;
@@ -1481,7 +1481,7 @@ body {
   letter-spacing: -0.02em;
 }
 
-.premiumHero h1 span {
+.premiumHero .heroBrand span {
   margin-top: 0;
   color: #ffffff;
   background: none;
@@ -1679,7 +1679,7 @@ body {
 /* Mobile typography */
 
 @media (max-width: 760px) {
-  .premiumHero h1 {
+  .premiumHero .heroBrand {
     font-size: clamp(34px, 9vw, 42px);
     line-height: 1.04;
   }
@@ -1752,7 +1752,7 @@ body {
 }
 
 /* Золотистый акцент в главном заголовке */
-.premiumHero h1 span {
+.premiumHero .heroBrand span {
   color: var(--gold-2);
   text-shadow: 0 16px 46px rgba(212, 175, 55, 0.18);
 }
@@ -1976,13 +1976,13 @@ body {
 }
 
 /* Заголовок чуть компактнее */
-.premiumHero h1 {
+.premiumHero .heroBrand {
   font-size: clamp(54px, 6.5vw, 96px) !important;
   line-height: 1.01 !important;
 }
 
 /* Publication — красное золото, не жёлтое */
-.premiumHero h1 span {
+.premiumHero .heroBrand span {
   color: var(--gold-2) !important;
   text-shadow:
     0 14px 42px rgba(183, 110, 63, 0.26),
@@ -2169,7 +2169,7 @@ body {
 }
 
 /* Publication — красивое золото */
-.premiumHero h1 span {
+.premiumHero .heroBrand span {
   color: var(--gold-2) !important;
   text-shadow:
     0 16px 42px rgba(214, 168, 79, 0.28),
@@ -7913,4 +7913,105 @@ body {
   display: flex;
   flex-wrap: wrap;
   gap: 10px;
+}
+
+/* Аудит 16.12: H1 с ключевыми словами (Scopus, OAK, nashriyot), название — крупной вывеской */
+.premiumHero .heroBrand {
+  display: block;
+}
+
+.premiumHero h1.heroTitle {
+  max-width: 900px;
+  margin: 22px 0 0;
+  color: #ffffff;
+  font-family: inherit;
+  font-size: clamp(22px, 2.4vw, 34px);
+  font-weight: 700;
+  line-height: 1.3;
+  letter-spacing: -0.005em;
+}
+
+@media (max-width: 760px) {
+  .premiumHero h1.heroTitle {
+    margin-top: 16px;
+    font-size: clamp(20px, 5.6vw, 26px);
+  }
+}
+
+/* Блок «Результаты»: опубликованные статьи и отзывы (src/content/proof.ts) */
+.proofArticles {
+  display: grid;
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.proofArticles li {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 4px 14px;
+  padding: 18px 20px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: #ffffff;
+}
+
+.proofArticles a {
+  font-weight: 700;
+  color: inherit;
+}
+
+.proofIndex {
+  grid-row: span 2;
+  align-self: start;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: rgba(5, 24, 58, 0.08);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.proofJournal {
+  color: #667085;
+  font-size: 14px;
+}
+
+.proofReviewsHeader {
+  margin-top: 48px;
+}
+
+.proofReviews {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.proofReview {
+  margin: 0;
+  padding: 24px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: linear-gradient(180deg, #ffffff, #f7f8ff);
+}
+
+.proofReview blockquote {
+  margin: 0 0 16px;
+  line-height: 1.7;
+}
+
+.proofReview figcaption {
+  display: grid;
+  gap: 2px;
+  font-size: 14px;
+}
+
+.proofReview figcaption span {
+  color: #667085;
+}
+
+@media (max-width: 900px) {
+  .proofReviews {
+    grid-template-columns: 1fr;
+  }
 }

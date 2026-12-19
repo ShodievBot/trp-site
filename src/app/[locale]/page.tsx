@@ -8,6 +8,7 @@ import { PopularPages } from '@/components/PopularPages';
 import { LatestNews } from '@/components/LatestNews';
 import { LegacyGallery } from '@/components/LegacyGallery';
 import { pageMetadata } from '@/lib/seo';
+import { ProofBlock } from '@/components/ProofBlock';
 
 export const revalidate = 300;
 
@@ -139,17 +140,17 @@ const content = {
 
 const meta = {
   uz: {
-    title: 'The Most Reliable Publication — ilmiy nashrlar va xalqaro konferensiyalar',
+    title: 'Scopus va OAK jurnallarida maqola chop etish — TRP nashriyoti',
     description:
       'Scopus va OAK jurnallarida ilmiy maqolalar, monografiya va darsliklar nashri, xalqaro konferensiyalar tashkil etish. Ilmiy tadqiqotlar markazi va nashriyot.',
   },
   ru: {
-    title: 'The Most Reliable Publication — научные публикации и международные конференции',
+    title: 'Публикация статей в журналах Scopus и ОАК — издательство TRP',
     description:
       'Публикации в журналах Scopus и ОАК, издание монографий и учебников, организация международных конференций. Научно-исследовательский центр и издательство.',
   },
   en: {
-    title: 'The Most Reliable Publication — scientific publications and international conferences',
+    title: 'Publishing articles in Scopus and OAK journals — TRP Publishing',
     description:
       'Publications in Scopus and academic journals, monographs and textbooks, international conference organization. A scientific research center and publishing house.',
   },
@@ -181,10 +182,12 @@ export default async function HomePage({ params }: Props) {
         <div className="premiumHeroInner">
           <div className="premiumBadge">{c.badge}</div>
 
-          <h1>
-            The Most Reliable
+          <div className="heroBrand">
+            The Most Reliable{' '}
             <span>Publication</span>
-          </h1>
+          </div>
+
+          <h1 className="heroTitle">{t.heroTitle}</h1>
 
           <p className="premiumHeroText">{t.heroText}</p>
 
@@ -235,6 +238,8 @@ export default async function HomePage({ params }: Props) {
           ))}
         </div>
       </section>
+
+      <ProofBlock locale={locale} />
 
       <section className="conferenceBlock">
         <div className="conferenceCard">

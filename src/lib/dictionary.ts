@@ -3,6 +3,7 @@ import type { Locale } from './i18n';
 export const dictionary = {
   uz: {
     brand: 'The Most Reliable Publication',
+    heroTitle: 'Scopus va OAK jurnallarida maqola chop etish — TRP nashriyoti',
     subtitle: 'Ilmiy tadqiqotlar markazi',
     heroText:
       'Ilmiy nashrlar, xalqaro konferensiyalar, Scopus, OAK jurnallari va nashriyot xizmatlari bo‘yicha ishonchli hamkor.',
@@ -17,6 +18,7 @@ export const dictionary = {
   },
   ru: {
     brand: 'The Most Reliable Publication',
+    heroTitle: 'Публикация статей в журналах Scopus и ОАК — издательство TRP',
     subtitle: 'Научно-исследовательский центр',
     heroText:
       'Надёжный партнёр по научным публикациям, международным конференциям, Scopus, журналам ОАК и издательским услугам.',
@@ -31,6 +33,7 @@ export const dictionary = {
   },
   en: {
     brand: 'The Most Reliable Publication',
+    heroTitle: 'Publishing articles in Scopus and OAK journals — TRP Publishing',
     subtitle: 'Scientific Research Center',
     heroText:
       'A reliable partner for scientific publications, international conferences, Scopus, academic journals and publishing services.',
@@ -45,6 +48,7 @@ export const dictionary = {
   },
   tr: {
     brand: 'The Most Reliable Publication',
+    heroTitle: 'Scopus ve OAK dergilerinde makale yayını — TRP Yayınevi',
     subtitle: 'Bilimsel Araştırma Merkezi',
     heroText:
       'Bilimsel yayınlar, uluslararası konferanslar, Scopus, akademik dergiler ve yayıncılık hizmetlerinde güvenilir ortağınız.',
@@ -59,6 +63,7 @@ export const dictionary = {
   },
   kk: {
     brand: 'The Most Reliable Publication',
+    heroTitle: 'Scopus және ОАК журналдарында мақала жариялау — TRP баспасы',
     subtitle: 'Ғылыми-зерттеу орталығы',
     heroText:
       'Ғылыми басылымдар, халықаралық конференциялар, Scopus, ОАК журналдары және баспа қызметтері бойынша сенімді серіктес.',
